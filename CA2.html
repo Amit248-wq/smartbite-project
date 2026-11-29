@@ -1,0 +1,789 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartBite - Campus Canteen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar" id="home">
+
+        <a href="#home" class="logo">🍔 SmartBite</a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+            <a href="track-order.html">Track Order</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+
+        <a href="cart.html" class="cart-link">
+            🛒 Cart
+        </a>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <p class="eyebrow">MADE FOR YOUR BREAK</p>
+
+            <h1>
+                Your campus food,<br>
+                <span>made simple.</span>
+            </h1>
+
+            <p>
+                Explore your favourite canteen food,
+                discover new snacks and check prices
+                before your next college break.
+            </p>
+
+            <a href="#menu" class="main-button">
+                Explore Menu →
+            </a>
+
+        </div>
+
+        <div class="hero-image">🍔</div>
+
+    </section>
+
+
+    <!-- MENU SECTION -->
+    <section class="menu-section" id="menu">
+
+        <div class="section-heading">
+
+            <p class="eyebrow">YOUR BREAK, YOUR PICK</p>
+
+            <h2>Explore Our Menu</h2>
+
+            <p>Choose a category to explore your favourites.</p>
+
+        </div>
+        <!-- Menu Search Bar -->
+<div class="menu-search">
+    <input
+        type="text"
+        id="menu-search"
+        placeholder="🔍 Search your favourite food..."
+    >
+</div>
+    <!-- Menu Category Filters -->
+<div class="category-filters">
+
+    <button class="filter-btn active" data-filter="all">
+        All
+    </button>
+
+    <button class="filter-btn" data-filter="snacks">
+        Snacks
+    </button>
+
+    <button class="filter-btn" data-filter="fast-food">
+        Fast Food
+    </button>
+
+    <button class="filter-btn" data-filter="beverages">
+        Beverages
+    </button>
+
+    <button class="filter-btn" data-filter="combos">
+        Combos
+    </button>
+
+    <button class="filter-btn" data-filter="desserts">
+        Desserts
+    </button>
+
+</div>
+        <!-- 1. SNACKS -->
+        <details class="category-section">
+
+            <summary class="category-title">
+                <span>🥟 Snacks</span>
+                <span class="category-arrow">⌄</span>
+            </summary>
+
+            <div class="food-grid">
+
+                <!-- Momos -->
+                <div class="food-card">
+
+                    <div class="food-image momos">🥟</div>
+
+                    <div class="food-details">
+
+                        <h3>Steamed Momos</h3>
+                        <p>Soft momos with spicy chutney.</p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">₹70</span>
+
+                            <button class="food-button add-to-cart"
+                                data-name="Steamed Momos"
+                                data-price="70">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- French Fries -->
+                <div class="food-card">
+
+                    <div class="food-image fries">🍟</div>
+
+                    <div class="food-details">
+
+                        <h3>French Fries</h3>
+                        <p>Golden and crispy potato fries.</p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">₹50</span>
+
+                            <button class="food-button add-to-cart"
+                                data-name="French Fries"
+                                data-price="50">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Samosa -->
+                <div class="food-card">
+
+                    <div class="food-image samosa">🥟</div>
+
+                    <div class="food-details">
+
+                        <h3>Samosa</h3>
+                        <p>Crispy samosa with delicious filling.</p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">₹20</span>
+
+                            <button class="food-button add-to-cart"
+                                data-name="Samosa"
+                                data-price="20">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Spring Roll -->
+                <div class="food-card">
+
+                    <div class="food-image spring-roll">🌯</div>
+
+                    <div class="food-details">
+
+                        <h3>Spring Roll</h3>
+                        <p>Crunchy rolls with vegetable filling.</p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">₹50</span>
+
+                            <button class="food-button add-to-cart"
+                                data-name="Spring Roll"
+                                data-price="50">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Veg Pakora -->
+                <div class="food-card">
+
+                    <div class="food-image veg-pakora">🍘</div>
+
+                    <div class="food-details">
+
+                        <h3>Veg Pakora</h3>
+                        <p>Hot and crispy vegetable pakoras.</p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">₹40</span>
+
+                            <button class="food-button add-to-cart"
+                                data-name="Veg Pakora"
+                                data-price="40">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </details>
+
+
+        <!-- 2. FAST FOOD -->
+        <details class="category-section">
+
+            <summary class="category-title">
+                <span>🍔 Fast Food</span>
+                <span class="category-arrow">⌄</span>
+            </summary>
+
+            <div class="food-grid">
+
+                <!-- Burger -->
+                <div class="food-card">
+
+                    <div class="food-image burger">🍔</div>
+
+                    <div class="food-details">
+
+                        <h3>Veg Burger</h3>
+                        <p>Fresh vegetables and crispy patty.</p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">₹60</span>
+
+                            <button class="food-button add-to-cart"
+                                data-name="Veg Burger"
+                                data-price="60">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Maggi -->
+                <div class="food-card">
+
+                    <div class="food-image maggi">🍜</div>
+
+                    <div class="food-details">
+
+                        <h3>Masala Maggi</h3>
+                        <p>Hot noodles with Indian spices.</p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">₹40</span>
+
+                            <button class="food-button add-to-cart"
+                                data-name="Masala Maggi"
+                                data-price="40">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Paneer Wrap -->
+                <div class="food-card">
+
+                    <div class="food-image wrap">🌯</div>
+
+                    <div class="food-details">
+
+                        <h3>Paneer Wrap</h3>
+                        <p>Spiced paneer with fresh salad.</p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">₹80</span>
+
+                            <button class="food-button add-to-cart"
+                                data-name="Paneer Wrap"
+                                data-price="80">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Sandwich -->
+                <div class="food-card">
+
+                    <div class="food-image Veg-Sandwich">🥪</div>
+
+                    <div class="food-details">
+
+                        <h3>Veg Sandwich</h3>
+                        <p>Fresh vegetables with tasty sauces.</p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">₹60</span>
+
+                            <button class="food-button add-to-cart"
+                                data-name="Veg Sandwich"
+                                data-price="60">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Pizza -->
+                <div class="food-card">
+
+                    <div class="food-image pizza">🍕</div>
+
+                    <div class="food-details">
+
+                        <h3>Cheese Pizza</h3>
+                        <p>Delicious pizza topped with cheese.</p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">₹90</span>
+
+                            <button class="food-button add-to-cart"
+                                data-name="Cheese Pizza"
+                                data-price="90">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </details>
+
+
+        <!-- 3. BEVERAGES -->
+        <details class="category-section">
+
+            <summary class="category-title">
+                <span>🥤 Beverages</span>
+                <span class="category-arrow">⌄</span>
+            </summary>
+
+            <div class="food-grid">
+
+                <!-- Cold Coffee -->
+                <div class="food-card">
+
+                    <div class="food-image coffee">🥤</div>
+
+                    <div class="food-details">
+
+                        <h3>Cold Coffee</h3>
+                        <p>Refreshing chilled coffee.</p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">₹50</span>
+
+                            <button class="food-button add-to-cart"
+                                data-name="Cold Coffee"
+                                data-price="50">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Masala Chai -->
+                <div class="food-card">
+
+                    <div class="food-image Masala-Chai">☕</div>
+
+                    <div class="food-details">
+
+                        <h3>Masala Chai</h3>
+                        <p>Hot tea with refreshing spices.</p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">₹20</span>
+
+                            <button class="food-button add-to-cart"
+                                data-name="Masala Chai"
+                                data-price="20">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Lime Soda -->
+                <div class="food-card">
+
+                    <div class="food-image lime-soda">🍋</div>
+
+                    <div class="food-details">
+
+                        <h3>Fresh Lime Soda</h3>
+                        <p>Fresh and refreshing lime drink.</p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">₹40</span>
+
+                            <button class="food-button add-to-cart"
+                                data-name="Fresh Lime Soda"
+                                data-price="40">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Mango Shake -->
+                <div class="food-card">
+
+                    <div class="food-image Mango-Shake">🥭</div>
+
+                    <div class="food-details">
+
+                        <h3>Mango Shake</h3>
+                        <p>Sweet and creamy mango shake.</p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">₹60</span>
+
+                            <button class="food-button add-to-cart"
+                                data-name="Mango Shake"
+                                data-price="60">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </details>
+
+
+        <!-- 4. SPECIAL COMBOS -->
+        <details class="category-section">
+
+            <summary class="category-title">
+                <span>🎁 Special Combo Offers</span>
+                <span class="category-arrow">⌄</span>
+            </summary>
+
+            <div class="food-grid">
+
+                <!-- Burger Combo -->
+                <div class="food-card">
+
+                    <div class="food-image burger-combo">🍔 🥤</div>
+
+                    <div class="food-details">
+
+                        <h3>Burger + Cold Coffee</h3>
+                        <p>A perfect combo for your break.</p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">₹99</span>
+
+                            <button class="food-button add-to-cart"
+                                data-name="Burger + Cold Coffee Combo"
+                                data-price="99">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Momos Combo -->
+                <div class="food-card">
+
+                    <div class="food-image momos-combo">🥟 🥤</div>
+
+                    <div class="food-details">
+
+                        <h3>Momos + Cold Coffee</h3>
+                        <p>Your favourite snacks together.</p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">₹109</span>
+
+                            <button class="food-button add-to-cart"
+                                data-name="Momos + Cold Coffee Combo"
+                                data-price="109">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Maggi Combo -->
+                <div class="food-card">
+
+                    <div class="food-image maggi-combo">🍜 ☕</div>
+
+                    <div class="food-details">
+
+                        <h3>Maggi + Chai</h3>
+                        <p>A simple and tasty evening combo.</p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">₹55</span>
+
+                            <button class="food-button add-to-cart"
+                                data-name="Maggi + Chai Combo"
+                                data-price="55">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </details>
+
+
+        <!-- 5. DESSERTS -->
+        <details class="category-section">
+
+            <summary class="category-title">
+                <span>🍰 Desserts</span>
+                <span class="category-arrow">⌄</span>
+            </summary>
+
+            <div class="food-grid">
+
+                <!-- Brownie -->
+                <div class="food-card">
+
+                    <div class="food-image brownie">🍫</div>
+
+                    <div class="food-details">
+
+                        <h3>Chocolate Brownie</h3>
+                        <p>Soft and delicious chocolate brownie.</p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">₹50</span>
+
+                            <button class="food-button add-to-cart"
+                                data-name="Chocolate Brownie"
+                                data-price="50">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Gulab Jamun -->
+                <div class="food-card">
+
+                    <div class="food-image gulab-jamun">🍡</div>
+
+                    <div class="food-details">
+
+                        <h3>Gulab Jamun</h3>
+                        <p>Sweet and soft traditional dessert.</p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">₹30</span>
+
+                            <button class="food-button add-to-cart"
+                                data-name="Gulab Jamun"
+                                data-price="30">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Ice Cream -->
+                <div class="food-card">
+
+                    <div class="food-image ice-cream">🍨</div>
+
+                    <div class="food-details">
+
+                        <h3>Vanilla Ice Cream</h3>
+                        <p>Cool and creamy vanilla ice cream.</p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">₹40</span>
+
+                            <button class="food-button add-to-cart"
+                                data-name="Vanilla Ice Cream"
+                                data-price="40">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </details>
+
+<div id="no-results" class="no-results" style="display: none;">
+    <div class="no-results-icon">🔍</div>
+    <h3>No Food Items Found</h3>
+    <p>Sorry! Try searching for another food item.</p>
+</div>
+
+        <p class="sample-note">
+            Sample food items and prices for project demonstration.
+        </p>
+
+    </section>
+
+
+    <!-- ORDER INFORMATION -->
+    <section class="order-info" id="order-info">
+
+        <h2>Plan Your Next Break!</h2>
+
+        <p>
+            SmartBite is a front-end website prototype for exploring
+            campus food options. Students can select food items,
+            manage their cart and place demonstration orders.
+            Online payment is not enabled in this version.
+        </p>
+
+        <a href="#menu" class="main-button">
+            Explore Food Again
+        </a>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section" id="about">
+
+        <p class="eyebrow">ABOUT OUR PROJECT</p>
+
+        <h2>Making the Canteen Experience Simpler</h2>
+
+        <p>
+            SmartBite is a Design Thinking project concept that helps
+            students view food options and prices in one convenient place.
+            The website focuses on simple navigation and clear information.
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer id="contact">
+
+        <a href="#home" class="logo footer-logo">
+            🍔 SmartBite
+        </a>
+
+        <p>Designed for a better campus break.</p>
+
+        <small>
+            First-year Design Thinking Project | HTML, CSS and JavaScript
+        </small>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
